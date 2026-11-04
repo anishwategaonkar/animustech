@@ -371,13 +371,13 @@ JOBS = [
      "industry": "Marketing & SaaS",
      "posted": "2026-11-04",
      "valid_through": "2027-01-03",
-     "salary_min": None,
-     "salary_max": None,
+     "salary_min": 2000000,
+     "salary_max": 2000000,
      "client_note": "A specialist technical marketing company working with SaaS, AI and cloud brands on cloud marketplace listings, AI driven discovery and demand generation, with a growing AWS and cloud partnership practice. Based in Sector 17, Chandigarh, with this role open fully remote across India.",
      "summary": ("Own the AWS relationship end to end. This is the person who drives tier advancement, "
                  "competencies and service delivery programs, finds the co-sell and joint GTM opportunities, "
-                 "and turns a partner logo into actual sourced pipeline. Fully remote across India, open to "
-                 "candidates anywhere in the country."),
+                 "and turns a partner logo into actual sourced pipeline. Fully remote across India, and priced "
+                 "for the scarcity of the skill rather than the years on the CV."),
      "responsibilities": [
          "Own and manage strategic relationships with AWS and other technology partners, building partnerships that last",
          "Drive cloud partner programs, tier advancements, competencies and service delivery programs from planning through completion",
