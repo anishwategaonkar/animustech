@@ -614,6 +614,43 @@ JOBS = [
      ],
     },
 
+    {
+     "slug": "business-development-executive-b2b-institutional-sales-mumbai",
+     "title": "Business Development Executive (B2B Institutional Sales)",
+     "location": "Mumbai",
+     "region": "Maharashtra",
+     "remote": False,
+     "employment": "FULL_TIME",
+     "experience": "Freshers to 1 year",
+     "industry": "Education",
+     "posted": "2026-12-21",
+     "valid_through": "2027-02-19",
+     "salary_min": None,
+     "salary_max": None,
+     "salary_note": "Up to ₹3.6 LPA",
+     "client_note": "An education company offering skill-building courses to schools, colleges and universities across India.",
+     "summary": "Sell skill-building courses to schools, colleges and universities, owning the full B2B sales process from first lead to closed deal.",
+     "responsibilities": [
+         "Generate leads by identifying and researching schools, colleges and universities that fit our programs",
+         "Work on leads provided by the company and follow up on them consistently",
+         "Cold call decision makers at institutions and introduce our courses",
+         "Understand each institution's needs and pitch the right program",
+         "Follow up, handle objections and close deals",
+         "Keep lead and pipeline records up to date",
+     ],
+     "requirements": [
+         "Recent graduate with any degree; BBA or MBA preferred",
+         "1 or 2 internships, in any field",
+         "Fluent English, spoken and written (mandatory)",
+         "Comfortable with cold calling and talking to senior decision makers",
+         "Confident communicator who can follow up with persistence",
+     ],
+     "nice_to_have": [
+         "Any exposure to sales, lead generation or business development",
+         "Basic knowledge of tools such as Excel or a CRM",
+     ],
+    },
+
 ]
 
 # Previous postings are retained for reference but are not published.
