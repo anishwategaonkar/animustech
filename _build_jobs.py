@@ -285,6 +285,29 @@ def build_apply(j, loc):
     subject = f"Application: {j['title']} ({j['slug']})"
     thanks_url = f"{SITE}/jobs/{j['slug']}/apply/thank-you/"
 
+    # Some clients screen on something beyond a CV, for example a short intro video.
+    # A role can declare those as extra_fields; every other role is unaffected.
+    note_html = ""
+    if j.get("apply_note"):
+        note_html = f'\n      <p class="hero__lead"><strong>{j["apply_note"]}</strong></p>'
+
+    extra_html = ""
+    for f in j.get("extra_fields", []):
+        fid = f["id"]
+        req = " required" if f.get("required") else ""
+        star = " *" if f.get("required") else ""
+        helptext = f'\n        <p class="form-note">{f["help"]}</p>' if f.get("help") else ""
+        if f.get("type") == "textarea":
+            control = (f'<textarea id="{fid}" name="{f["name"]}"{req} '
+                       f'placeholder="{f.get("placeholder", "")}"></textarea>')
+        else:
+            control = (f'<input type="{f.get("type", "text")}" id="{fid}" '
+                       f'name="{f["name"]}"{req} placeholder="{f.get("placeholder", "")}">')
+        extra_html += (f'\n      <div class="field">\n'
+                       f'        <label for="{fid}">{f["label"]}{star}</label>\n'
+                       f'        {control}{helptext}\n'
+                       f'      </div>\n')
+
     body = f"""
 <section class="hero hero--sub">
   <div class="hero__grid" aria-hidden="true"></div>
@@ -296,9 +319,9 @@ def build_apply(j, loc):
     <span class="eyebrow">{j['title']} · {loc}</span>
     <h1>Apply for this role</h1>
     <p class="hero__lead">
-      Six short questions, no account needed. A recruiter reads every application and you
+      A few short questions, no account needed. A recruiter reads every application and you
       will hear back either way.
-    </p>
+    </p>{note_html}
   </div>
 </section>
 
@@ -363,6 +386,7 @@ def build_apply(j, loc):
         <textarea id="fit" name="Why they are a fit" required placeholder="A few sentences on relevant experience and why this role makes sense for you."></textarea>
       </div>
 
+{extra_html}
       <div class="field">
         <label for="resume">Resume (PDF or Word) *</label>
         <input type="file" id="resume" name="Resume" accept=".pdf,.doc,.docx" required>

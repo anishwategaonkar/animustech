@@ -651,6 +651,69 @@ JOBS = [
      ],
     },
 
+    {
+     "slug": "inside-sales-executive-chennai",
+     "title": "Inside Sales Executive",
+     "location": "Chennai",
+     "region": "Tamil Nadu",
+     "remote": False,
+     "employment": "FULL_TIME",
+     "experience": "1 to 3 years",
+     "industry": "Wellness & Consumer",
+     "posted": "2026-12-23",
+     "valid_through": "2027-02-21",
+     "salary_min": None,
+     "salary_max": None,
+     "salary_note": "Fixed pay plus incentive on every order closed",
+     "client_note": "A premium wellness hardware brand based in Chetpet, Chennai, selling saunas, ice baths and recovery systems to hotels, builders, athletes and individual buyers.",
+     "summary": ("Own every enquiry that reaches the business and take it all the way to a closed order. "
+                 "This is not a call centre seat and not a lead sheet job: you get your own book of customers "
+                 "from day one, selling premium recovery hardware to hotels, builders, athletes and serious "
+                 "individual buyers. Worth being straight about the trade: leads arrive at odd hours, quiet "
+                 "months mean reworking old enquiries, and high ticket buyers will go quiet after three demos. "
+                 "If you need a quick close every day to feel good, this is not the role."),
+     "responsibilities": [
+         "Respond to every inbound enquiry quickly and own it through to a closed order",
+         "Run phone and WhatsApp follow ups as your main sales floor, including voice notes, photos and short videos",
+         "Book demos, and make sure the people who book them actually turn up",
+         "Build quotes and proposals, and follow through all the way to payment",
+         "Chase quotes that are sitting with an architect, a procurement team or a decision maker until there is an answer",
+         "Keep the CRM current every day, so nobody ever has to ask what happened to a lead",
+         "Rework older enquiries in slower months rather than waiting for new ones to arrive",
+         "Feed what customers keep asking for back to the product and marketing teams",
+     ],
+     "requirements": [
+         "1 to 3 years in sales, with phone and WhatsApp selling essential",
+         "Fluent English and Tamil; Hindi is an advantage",
+         "You reply in minutes rather than hours, because a lead that waits until tomorrow becomes someone else's customer",
+         "You follow up until there is a yes, a no or a date, and you know that sending the quote is not the same as a decision",
+         "You sell with questions rather than a pitch, and find out why someone wants a product before recommending one",
+         "You can talk to a hotel GM in the morning and a gym owner in the evening without changing who you are",
+         "You know your own conversion rate without opening the CRM to check",
+         "A no carries no ego: you log the reason and move to the next one",
+         "Able to work in office in Chetpet, Chennai",
+     ],
+     "nice_to_have": [
+         "High ticket or premium product sales experience",
+         "Experience selling to hotels, builders, architects or fitness businesses",
+         "Comfortable treating CRM discipline as a daily habit rather than an admin chore",
+     ],
+     "apply_note": "This role also needs a 60 second video, not just a CV. No video, no interview - that is the first test.",
+     "extra_fields": [
+         {
+          "id": "video",
+          "name": "60 second video link",
+          "label": "Link to your 60 second video",
+          "type": "url",
+          "required": True,
+          "placeholder": "https:// link to your video",
+          "help": ("Answer this on camera: a homeowner says our ice bath is too expensive, what do you say next? "
+                   "Record it on your phone, upload to Google Drive, YouTube as unlisted, or Loom, and paste the "
+                   "link here. Please check the link is viewable before you submit."),
+         },
+     ],
+    },
+
 ]
 
 # Previous postings are retained for reference but are not published.
